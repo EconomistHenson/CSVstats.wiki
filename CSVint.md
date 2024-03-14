@@ -1,5 +1,5 @@
 #  CSVint
-This is decended from [CSVcell](./CSVcell) 
+The basic cell containing a string representation is the simplest and most common. This datatype inherits from [CSVcell](./CSVcell) 
 
 
 
