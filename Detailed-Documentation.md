@@ -19,22 +19,13 @@ This is name of the column that the data is being extracted to.  It is not neces
 This will be the name of the column that the field of the column of the data that hit is being extracted to.
 ### Newvalue
 Will more complex fields, it is necessary to actually process the data to some degree in order to decide whether to extract the record.  An example is where the data for one particular year is required.  Once the data has been extracted, the analyst may want to save it for future
-processing.  This can be very much the case with date data.
+processing.  This can be very much the case with date data
 
-
-        # position of column in source database
-        self.posold = colold
-        # position in database to be created
-        self.posnew = colnew
-        # name of column in old database
-        self.oldname = ""
-        # default return value
-        self.newval = ""
-
+## CSVint
 
 
 ## CSVdate
-There is likely no format that is more difficult to process than the 
+There is likely no data item more difficult to process than the dates.  In this version, we are abstracting from the  
 
 
 
