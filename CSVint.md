@@ -9,9 +9,12 @@ This is the column from the source dataframe. Typically, the source data frame w
 This is the column for the target dataframe.  The basic process is that for every record the CSV data will go from one column to the other.
 ***
 As each record is read 
-### getnew - this method should be run as each record is read.  The following objects will be available depending on whether the getnew method returns True or False.
-#### newval - if getnew returns True newval will be a string representing the data in the field, other wise it is empty. 
-#### datint - this will be the integer value equivalent to the string otherwise NAN. Note that datint is calculated as a way of determining if a valid integer exists in the field.  It is also important to note that many situation where there is a decision to to include a field this may be important.
+### getnew 
+This method should be run as each record is read.  The following objects will be available depending on whether the getnew method returns True or False.
+#### newval 
+If getnew returns True newval will be a string representing the data in the field, other wise it is empty. 
+#### datint 
+This will be the integer value equivalent to the string otherwise NAN. Note that datint is calculated as a way of determining if a valid integer exists in the field.  It is also important to note that many situation where there is a decision to to include a field this may be important.
 
 ## Optional variations
 If False newval will be an empty string and datint 
